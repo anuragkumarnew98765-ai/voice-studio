@@ -1,0 +1,5 @@
+Android package id: com.voicestudio.ai
+App name: Voice Studio AI
+Wrapper: Capacitor 7
+Build instructions: see ../README.md
+This source project contains the Android wrapper configuration; an installable APK must be compiled with Android SDK/Android Studio.

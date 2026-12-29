@@ -1,0 +1,6 @@
+{
+  "appId": "com.voicestudio.ai",
+  "appName": "Voice Studio AI",
+  "webDir": "www",
+  "server": {"androidScheme": "https" }
+}
